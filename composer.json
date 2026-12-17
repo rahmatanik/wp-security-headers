@@ -1,0 +1,7 @@
+{
+  "name": "rahmatanik/wp-security-headers",
+  "description": "WordPress plugin that adds safe HTTP security headers (nosniff, Referrer-Policy, X-Frame-Options, Permissions-Policy, opt-in HSTS) with a settings page.",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "require": { "php": ">=8.0" }
+}
